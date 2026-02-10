@@ -1,9 +1,9 @@
-# pytorch-mnist-neural-network
+# cifar-10-nn-pytorch
 
 
 ### download
 
-        git clone https://github.com/jero98772/pytorch-mnist-neural-network
+        git clone https://github.com/jero98772/cifar-10-nn-pytorch
 
 ### install requieriments
 
